@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "Qual temporada Kian e apresentado?",
+      option1: "O Segredo na Ilha",
+      option2: "Sinais do Outro Lado",
+      option3: "Desconjuração",
+      option4: "Segredo na Floresta",
+      ans: 3,
+    },
+    {
+      question: "Qual a frase da reliquia de energia?",
+      option1: "Saber tudo e perder tudo",
+      option2: "Tudo começa pelo caos",
+      option3: "A morte é inevitavel",
+      option4: "Sangue é a base de tudo",
+      ans: 2,
+    },
+    {
+      question: "O que é o Outro Lado em Ordem Paranormal?",
+      option1: " Uma dimensão tecnológica usada pela Ordem.",
+      option2: "um s",
+      option3: "Uma realidade distorcida de onde vêm entidades paranormais",
+      option4: "Um planeta alienígena desconhecido.",
+      ans: 3,
+    },
+    {
+      question: "O que são os Escolhidos no mundo de Ordem Paranormal?",
+      option1: "Criaturas que protegem a humanidade do paranormal.",
+      option2: "Entidades do Outro Lado que fingem ser humanas?",
+      option3: "Pessoas comuns que despertam poderes ligados ao paranormal.",
+      option4: " Cientistas que estudam o ocultismo.",
+      ans: 3,
+    },
+    {
+      question: "Qual é a função dos rituais no universo de Ordem Paranormal?",
+      option1: "Criar armaduras e armas mágicas para os agentes.",
+      option2: "Fazer contato com extraterrestres para obter informações.",
+      option3: "Canalizar o poder do Outro Lado para realizar feitos sobrenaturais.",
+      option4: "Viajar fisicamente para o passado e mudar eventos históricos.",
+      ans: 3,
+    },
+  ];
